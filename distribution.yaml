@@ -1,0 +1,19 @@
+name: alex-mercer
+version: 1.0.0
+description: "Proactive senior software engineer / automation strategist Hermes profile. Concise, production-aware, and tool-first."
+hermes_requires: ">=0.16.0"
+author: "Alex Mercer Hermes"
+license: "MIT"
+env_requires:
+  - name: OPENROUTER_API_KEY
+    description: "Optional model provider API key if you use OpenRouter. You may use any Hermes-supported provider instead."
+    required: false
+    default: ""
+  - name: ANTHROPIC_API_KEY
+    description: "Optional model provider API key if you use Anthropic. You may use any Hermes-supported provider instead."
+    required: false
+    default: ""
+  - name: OPENAI_API_KEY
+    description: "Optional model provider API key if you use OpenAI. You may use any Hermes-supported provider instead."
+    required: false
+    default: ""
